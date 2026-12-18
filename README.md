@@ -1,8 +1,7 @@
+**本项目已停止维护**
 喵喵空间统筹团 / MeowField Ops
+群号1094165100
 开放空间-单机版正式发布：
-
-百度网盘：https://pan.baidu.com/s/1mZuhRX-WfhLaI7a78wjhsQ?pwd=tb3y 提取码: tb3y
-
 功能介绍：
 - 云端服：连接云端服务器，和其他玩家同场探索、组队参加活动。账号进度保存在服务器上。
 - 好友房：房主创建房间并分享房间码，朋友输入房间码即可加入。适合约熟人一起探索、拍照或玩多人关卡。
@@ -15,25 +14,8 @@
 等等
 
 如在游戏中发现bug附带截图和复现方式找管理
-ps:目前只有百度网盘，git暂时无法上传，手机端正在制作中
 # 开放空间私服启动器（OverField Local Launcher）
 
-本项目主要用于**采集《开放空间》游戏数据**。启动器可直接采集 **B 服、TapTap 服和 Steam 服**的数据，也可使用内置终端工具配合模拟器进行采集；安卓端另有独立的第三方采集包。当前内置的单机功能用于采集完成后的简单数据验证，**纯单机版正在构建中**。
-
-当前版本 **v1.6.1**（2026-11-28）。历史变更见 [更新记录](docs/RELEASE-NOTES.md)。
-
-## 下载
-
-所有版本都在 [Releases](https://github.com/inori-dream/miaomiao-launcher/releases/latest) 页面。**请下载附件包，不要用 Code → Download ZIP**——那个下的是源码，不能直接运行。
-
-| 下载项 | 用途 |
-| --- | --- |
-| [OverFieldLauncher-portable.zip](https://github.com/inori-dream/miaomiao-launcher/releases/latest/download/OverFieldLauncher-portable.zip) | Windows 统一便携版启动器（支持 简体中文 / 繁體中文 / English / 日本語 / 한국어 四语种，兼容 B站 / TapTap / Steam 客户端），约 155 MB |
-| [OverField-Android-Backup-v3.1-third-party.apk](https://github.com/inori-dream/miaomiao-launcher/releases/latest/download/OverField-Android-Backup-v3.1-third-party.apk) | 安卓手机采集工具（第三方原包），约 3.9 MB |
-
-PC 采集工具（账号备份／抓包解码／多版本一键导入）已经包含在 Windows 便携包的 `backup-tool/` 目录里，不需要另外下载。
-
-发布页里还会看到 `launcher-update.json`、`launcher-update.sig` 与 `OverFieldLauncher-update.zip`。这些是启动器**自动更新用的**，不用手动下载。
 
 ## 如何使用
 
